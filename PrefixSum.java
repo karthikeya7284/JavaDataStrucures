@@ -1,0 +1,18 @@
+public class PrefixSum {
+    public static void main(String[] args) {
+
+        int[] arr = {2, 4, 6, 8, 10};
+        int[] ps = new int[arr.length];
+
+        ps[0] = arr[0];
+
+        for (int i = 1; i < arr.length; i++) {
+            ps[i] = ps[i - 1] + arr[i];
+        }
+ 
+        // Print prefix sum array
+        for (int x : ps) {
+            System.out.print(x + " ");
+        }
+    }
+}
